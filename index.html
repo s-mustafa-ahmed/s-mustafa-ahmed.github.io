@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Syed Mustafa Ahmed — Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">SMA<span class="dot">.</span></span>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="smustafa-resume__3_.pdf" download class="nav-resume-btn">Resume ↓</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Syed Mustafa<br/>Ahmed</h1>
+      <div class="hero-role">
+        <span class="role-prefix">&gt; </span>
+        <span class="typed-text" id="typed"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-summary">BCA graduate building thoughtful software — from full-stack web apps to blockchain systems and AI-powered tools.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="code-block">
+        <span class="cb-line"><span class="cb-kw">const</span> developer = {</span>
+        <span class="cb-line">  name: <span class="cb-str">"Syed Mustafa"</span>,</span>
+        <span class="cb-line">  stack: [<span class="cb-str">"Python"</span>, <span class="cb-str">"Django"</span>, <span class="cb-str">"JS"</span>],</span>
+        <span class="cb-line">  status: <span class="cb-str">"open to work"</span></span>
+        <span class="cb-line">};</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="section-label">01 — About</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Turning logic<br/>into lived experience</h2>
+          <p>I'm an aspiring Software Engineer and BCA graduate from Hyderabad, India, with a strong foundation in Python, Java, C, JavaScript, and modern web technologies.</p>
+          <p>My work spans full-stack web development, decentralized systems, and AI-assisted developer tooling. I approach every problem analytically, drawing on both academic projects and professional freelancing experience.</p>
+          <p>I'm actively seeking entry-level opportunities in Software Engineering, Web Development, and Application Development where I can contribute meaningfully from day one.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Major Projects</span></div>
+            <div class="stat"><span class="stat-num">8.46</span><span class="stat-label">BCA CGPA</span></div>
+            <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Certifications</span></div>
+          </div>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="av-ring av-ring-1"></div>
+          <div class="av-ring av-ring-2"></div>
+          <div class="av-ring av-ring-3"></div>
+          <div class="av-center">SMA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <p class="section-label">02 — Skills</p>
+      <h2 class="section-title">Technical Arsenal</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">⟨/⟩</div>
+          <h3>Languages</h3>
+          <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">⚙</div>
+          <h3>Backend</h3>
+          <ul>
+            <li>Django</li>
+            <li>REST APIs</li>
+            <li>API Integration</li>
+            <li>Backend Fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">◻</div>
+          <h3>Frontend & Web</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Bootstrap</li>
+            <li>JSON / XML</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">⬡</div>
+          <h3>Database & Tools</h3>
+          <ul>
+            <li>MySQL</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Prompt Engineering</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="section-label">03 — Projects</p>
+      <h2 class="section-title">Things I've built</h2>
+      <div class="projects-list">
+
+        <article class="project-card reveal">
+          <div class="project-meta">
+            <span class="project-tag">Full-Stack Web</span>
+            <span class="project-tag">Django</span>
+            <span class="project-tag">Bootstrap</span>
+          </div>
+          <h3>Restaurant Reservation &amp; Ordering Website</h3>
+          <p>A full-stack restaurant platform where users can browse menus, place orders online, and make table reservations. Responsive front-end built with Bootstrap; backend logic, database management, and reservation systems handled by Django.</p>
+          <div class="project-highlights">
+            <span>Responsive UI</span>
+            <span>Django Backend</span>
+            <span>Reservation System</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-meta">
+            <span class="project-tag">Blockchain</span>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Cryptography</span>
+          </div>
+          <h3>Blockchain E-Voting: Privacy &amp; Transparency System</h3>
+          <p>A decentralised voting application using Python that guarantees tamper-proof results and voter anonymity. Cryptographic hashing and an immutable blockchain ledger power a transparent audit mechanism without ever compromising privacy.</p>
+          <div class="project-highlights">
+            <span>Cryptographic Hashing</span>
+            <span>Immutable Ledger</span>
+            <span>Audit Transparency</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-meta">
+            <span class="project-tag">AI / LLM</span>
+            <span class="project-tag">Django</span>
+            <span class="project-tag">REST API</span>
+          </div>
+          <h3>AI-Powered Bug Triage &amp; Developer Assistant</h3>
+          <p>A web application that uses large language models to analyse software bug reports, automatically classify issues by category and severity, and generate actionable summaries. Features an interactive dashboard for monitoring trends and a database-driven store for persistent bug tracking.</p>
+          <div class="project-highlights">
+            <span>LLM Integration</span>
+            <span>Prompt Engineering</span>
+            <span>Interactive Dashboard</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-dark">
+    <div class="container">
+      <p class="section-label">04 — Education</p>
+      <h2 class="section-title">Academic Background</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">2022 – 2025</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="timeline-place">Siddhartha Degree College — Osmania University</p>
+            <span class="timeline-grade">CGPA: 8.46</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">2020 – 2022</span>
+            <h3>MPC (Mathematics, Physics, Chemistry)</h3>
+            <p class="timeline-place">Sultan-Ul-Uloom Junior College</p>
+            <span class="timeline-grade">Score: 8.0</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-period">2019 – 2020</span>
+            <h3>High School</h3>
+            <p class="timeline-place">The Progress Global High School</p>
+            <span class="timeline-grade">Score: 9.7</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <p class="section-label">05 — Experience</p>
+      <h2 class="section-title">Where I've worked</h2>
+      <div class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <h3>Search Quality Evaluator</h3>
+            <p class="exp-company">TELUS International</p>
+          </div>
+          <span class="exp-period">Dec 2024 – Oct 2025</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Evaluated search queries and products for relevance and accurate categorisation.</li>
+          <li>Classified results across categories — Exact Match, Substitute, Complement/Relevant, and Irrelevant — to improve search quality at scale.</li>
+        </ul>
+        <div class="exp-tags">
+          <span>Search Evaluation</span>
+          <span>Data Annotation</span>
+          <span>Quality Assurance</span>
+          <span>Freelancing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section section-dark">
+    <div class="container">
+      <p class="section-label">06 — Certifications</p>
+      <h2 class="section-title">Credentials</h2>
+      <div class="cert-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">🎓</div>
+          <div class="cert-body">
+            <h3>Programming for Everybody</h3>
+            <p class="cert-sub">Getting Started with Python</p>
+            <p class="cert-issuer">University of Michigan — Coursera</p>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">🎓</div>
+          <div class="cert-body">
+            <h3>Python Data Structures</h3>
+            <p class="cert-sub">Core Data Structures in Python</p>
+            <p class="cert-issuer">University of Michigan — Coursera</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <p class="section-label">07 — Contact</p>
+      <h2 class="section-title">Let's build something</h2>
+      <p class="contact-intro">I'm actively looking for entry-level Software Engineering roles. Whether you have an opportunity, a question, or just want to say hello — my inbox is open.</p>
+      <div class="contact-links">
+        <a href="mailto:smustafaahmed108@gmail.com" class="contact-link">
+          <span class="contact-icon">✉</span>
+          <span>smustafaahmed108@gmail.com</span>
+        </a>
+        <a href="tel:+919000679068" class="contact-link">
+          <span class="contact-icon">☏</span>
+          <span>+91 90006 79068</span>
+        </a>
+      </div>
+      <a href="smustafa-resume__3_.pdf" download class="btn-primary download-btn">
+        Download Resume ↓
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="nav-logo">SMA<span class="dot">.</span></span>
+      <p>© 2025 Syed Mustafa Ahmed. Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
